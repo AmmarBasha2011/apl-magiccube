@@ -1,20 +1,20 @@
 {
-  "name": "magiccube",
-  "package": "magiccube",
-  "version": "1.0.0",
-  "title": "مكتبة magiccube — مكتبة magiccube للغة APL للغة APL",
-  "description": "مكتبة magiccube للغة APL. كلمات عربية للغة APL تلف حزمة magiccube.",
-  "entry": "magiccube_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "magiccube"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "magiccube"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-magiccube"
+ "name": "magiccube",
+ "package": "magiccube",
+ "version": "1.0.0",
+ "title": "مكتبة magiccube للغة APL",
+ "description": "مكتبة magiccube للغة APL. كلمات عربية للغة APL تلف حزمة magiccube.",
+ "entry": "magiccube_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "magiccube"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "magiccube"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-magiccube"
 }
