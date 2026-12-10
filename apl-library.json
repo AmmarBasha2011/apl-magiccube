@@ -3,7 +3,7 @@
  "package": "magiccube",
  "version": "1.0.0",
  "title": "مكتبة magiccube للغة APL",
- "description": "مكتبة magiccube للغة APL. كلمات عربية للغة APL تلف حزمة magiccube.",
+ "description": "محاكاة مكعّب روبيك وحلّه بأسماء عربية: الحلّال الأساسي ومعالجة أخطائه.",
  "entry": "magiccube_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
